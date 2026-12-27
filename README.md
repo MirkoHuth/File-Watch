@@ -2,7 +2,7 @@
 
 **See which program on your Windows PC reads, changes or deletes which file, and get warned when something looks suspicious.**
 
-[Deutsche Anleitung](LIESMICH.md) · [Build from source](#build-from-source) · [Privacy](#privacy) · Sister app: [Net Watch](https://github.com/MirkoHuth/Net-Watch)
+[Deutsche Anleitung](LIESMICH.md) · [Build from source](#build-from-source) · [Privacy](#privacy) · Sister apps: [Net Watch](https://github.com/MirkoHuth/Net-Watch), [Process Watch](https://github.com/MirkoHuth/Process-Watch), [LAN Watch](https://github.com/MirkoHuth/LAN-Watch), [Defender Watch](https://github.com/MirkoHuth/Defender-Watch)
 
 ![Live view: programs on the left, the folders they use on the right](docs/screenshots/live.png)
 
